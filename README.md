@@ -1,6 +1,6 @@
 # 文献引用完整性复现代码
 
-指导教师为尹建华。
+[指导教师个人主页](https://faculty.sdu.edu.cn/yinjianhua/zh_CN/index.htm)
 
 此项目复现生物医学论文中的证据句检索和引用支持关系判定。主要入口位于 `CitationAccuracyClassificationCode/`，包括 BM25 与 MonoT5 检索、MultiVerS 训练和检索重排、弃权分析与断言分解实验脚本。
 
